@@ -1,0 +1,32 @@
+<div class="sidebar">
+  <div class="center-menu">
+    <div class="menu-item"
+         [ngClass]="{'active': selectedMenu === 'Dashboard'}"
+         (click)="selectedMenu='Dashboard';routeToSubmenu('Dashboard')">
+      <span>Dashboard</span>
+    </div>
+
+    <div class="menu-item" *ngif="userType=='Users'"
+         [ngClass]="{'active': selectedMenu === 'Orders'}"
+         (click)="selectedMenu='Orders' ;routeToSubmenu('Orders')">
+      <span>Orders</span>
+    </div>
+
+    <div class="menu-item" *ngif="userType=='Users'"
+         [ngClass]="{'active': selectedMenu === 'Reports'}"
+         (click)="selectedMenu='Reports' ;routeToSubmenu('Delivery status')">
+      <span>Delivery status</span>
+    </div>
+    <div class="menu-item" *ngif="userType=='Users'"
+         [ngClass]="{'active': selectedMenu === 'Logs'}"
+         (click)="selectedMenu='Logs';routeToSubmenu('Stock Details')">
+      <span>Schedule</span>
+    </div>
+      <div class="menu-item" *ngif="userType=='Users'"
+         [ngClass]="{'active': selectedMenu === 'Logs'}"
+         (click)="selectedMenu='Logs';routeToSubmenu('Stock Details')">
+          <span>Stock Details</span>
+    </div>
+  </div>
+
+</div>

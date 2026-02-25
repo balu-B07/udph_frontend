@@ -1,0 +1,135 @@
+
+.full-width {
+    width: 100%;
+}
+
+.half-width {
+    width: 50%;
+}
+
+.fortyEight-width {
+    width: 48%;
+}
+
+.forty-width {
+    width: 40%;
+}
+
+
+.thirty-width {
+    width: 30%;
+}
+
+
+
+.toggleflex {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 2rem;
+}
+
+.roundbuttonstyle {
+    display: flex;
+    gap: 1rem;
+}
+
+.roundbuttonstyle mat-label {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 15.75px;
+    font-family: Roboto, sans-serif;
+    letter-spacing: normal;
+}
+
+.subheaderflex {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.subheaderflex .subheading {
+    font-weight: 400;
+    font-size: larger;
+}
+
+.subheaderflex .subtotal {
+    font-weight: 300;
+    font-size: small;
+}
+
+.searchstyle {
+    border: 1px solid #d5d2d2;
+    border-radius: 5px;
+    background-color: white;
+    padding: 0.5rem;
+    width: 100%;
+}
+
+mat-action-row .saveBS {
+    background: #5b84e3 0% 0% no-repeat padding-box;
+    border: transparent;
+    color: #ffffff;
+    border-radius: 0.5rem;
+    height: fit-content;
+    width: fit-content;
+    padding: 0.5rem 1.3rem;
+    margin: 0 1rem 0.5rem 0;
+}
+
+mat-action-row .saveBS:hover {
+    cursor: pointer;
+}
+
+mat-action-row .cancelBS {
+    border: 1px solid #5b84e3;
+    color: #5b84e3;
+    border-radius: 0.5rem;
+    background: inherit;
+    padding: 0.5rem 1.3rem;
+    margin: 0 0 0.5rem 1rem;
+}
+
+mat-action-row .cancelBS:hover {
+    cursor: pointer;
+}
+
+
+
+.summary_division {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    /* background-color: #f9f9f9; */
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.summary_subdivision {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* background-color: #fff; */
+    padding: 10px;
+    /* border-radius: 5px; */
+    /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); */
+}
+.summary-label {
+    color: black;
+    opacity: 0.6;
+    font-size: 12px;
+  }
+  
+  
+  .summary-value {
+    color: black;
+    opacity: 1;
+    font-size: 14px;
+  }
+
+  

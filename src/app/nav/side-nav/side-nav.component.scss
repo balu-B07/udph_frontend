@@ -1,0 +1,90 @@
+.sidebar {
+  width: 150px;
+  background-color: #222f4c;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  padding-top: 20px;
+  overflow: hidden;
+  border-right: 3px solid #e7e7e7;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.sidebar .menu-item {
+  padding: 10px 10px;
+  white-space: nowrap;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  position: relative;
+  opacity: 0.8
+}
+
+
+.material-symbols-rounded {
+  font-size: 20px;
+}
+
+
+.sidebar .menu-item .active{
+  opacity: 1;
+}
+
+
+.submenu-container {
+  position: absolute;
+  left: 50px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 10px;
+  z-index: 1000;
+}
+
+.submenu-heading {
+  color: #5A85E3;
+  font-size: small;
+  padding: 5px;
+}
+
+
+.submenu-item {
+  padding: 5px;
+  white-space: nowrap;
+  font-size: small;
+}
+
+.submenu-item:hover {
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+.submenu-container::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: -8px;
+  width: 0;
+  height: 0;
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+  border-right: 15px solid white;
+}
+
+.material-symbols-rounded.active-icon {
+  color: #5B84E3;
+  opacity: 1;
+}
+
+
+.nav-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+
+.nav-item.active {
+  background: #dbeafe;   
+  color: var(--themeGradient);       
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.15);
+}

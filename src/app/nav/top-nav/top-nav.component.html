@@ -1,0 +1,61 @@
+<!-- <nav class="navbar">
+  <div class="navbar-brand">
+    <img src="assets/logos/onnet.png" alt="Logo" class="logo" />
+    IPTV <b>OnDRM Console</b>
+  </div>
+
+  <div class="menu-item">
+    <span class="material-symbols-rounded" [ngClass]="{'active-icon': selectedMenu === 'Content'}">Dashboard</span>
+    Dashboard
+
+  </div>
+
+</nav> -->
+<nav class="navbar">
+
+  <div class="left-section">
+    <div class="navbar-brand">
+    <img src="assets/logos/onnet.png" alt="Logo" class="logo" />
+    IPTV <b>OnDRM Console</b>
+  </div>
+  </div>
+
+  <div class="center-menu">
+    <div class="nav-item"
+         [ngClass]="{'active': selectedMenu === 'Dashboard'}"
+         (click)="selectedMenu='Dashboard'">
+      <span class="material-symbols-outlined">dashboard</span>
+      <span>Dashboard</span>
+    </div>
+
+    <div class="nav-item"
+         [ngClass]="{'active': selectedMenu === 'STB'}"
+         (click)="selectedMenu='STB'">
+      <span class="material-symbols-outlined">tv</span>
+      <span>STB</span>
+    </div>
+
+    <div class="nav-item"
+         [ngClass]="{'active': selectedMenu === 'Reports'}"
+         (click)="selectedMenu='Reports'">
+      <span class="material-symbols-outlined">description</span>
+      <span>Reports</span>
+    </div>
+    <div class="nav-item"
+         [ngClass]="{'active': selectedMenu === 'Logs'}"
+         (click)="selectedMenu='Logs'">
+      <span class="material-symbols-outlined">article</span>
+      <span>Logs</span>
+    </div>
+    <!-- <div class="profile-icon"> -->
+      <div class="nav-item"
+         [ngClass]="{'active': selectedMenu === 'Logs'}"
+         (click)="selectedMenu='Logs'">
+      <span class="material-symbols-outlined">person</span>
+    </div>
+  </div>
+  <!-- <div class="right-section"> -->
+    
+  <!-- </div> -->
+
+</nav>

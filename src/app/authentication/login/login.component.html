@@ -1,0 +1,38 @@
+<div class="login-wrapper">
+  <!-- <div class="version">v1.3.33</div>
+  <div class="bg-circle"></div>
+  <div class="bg-triangle"></div>
+  <div class="bg-bottom-circle"></div> -->
+  <div class="center-content">
+    <div class="logo">
+      <img src="assets/logos/logo1.png">
+      <!-- <h1><span class="mana">ManaUri </span> <span class="bazar">BaZar </span> </h1> -->
+    </div>
+    <div class="login-card">
+      <h2>Login Page</h2>
+      <p class="sub-text">
+        Please login using the credentials 
+      </p>
+      <form [formGroup]="loginForm" (ngSubmit)="login()">
+        <div class="form-group">
+          <label>Login ID</label>
+          <input type="text" placeholder="Enter your login ID" formControlName="user">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="password-wrapper">
+            <input [type]="showPasswordField? 'text': 'password'" formControlName="password" (keydown.enter)="login()"
+              maxlength="20" class="custom__field">
+            <button type="button" class="eye-icon" (click)="showPassword()"><img
+                [src]="showPasswordField ? '/assets/icons/eye.svg' : '/assets/icons/eye-no.svg' "
+                alt="Show Password"></button>
+          </div>
+        </div>
+
+        <button type="submit" class="login-btn">login</button>
+      </form>
+
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,8 @@
+<div class="toast__container" *ngFor="let toast of activeToasts">
+    <div class="toast__container__content {{toast.type}}">
+      <!-- <p class="toast__heading">{{toast.heading}}</p> -->
+      <p class="toast__content">{{toast.content}}</p>
+      <!-- <img src="../../../assets/Icons/close.svg" alt="close" (click)="onToastClick(toast.id)"> -->
+    </div>
+  </div>
+  

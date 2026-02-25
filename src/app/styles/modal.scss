@@ -1,0 +1,150 @@
+
+.modal {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 50px);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1000;
+  top: 3rem;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 8px;
+  width: 430px;
+  max-width: 90%;
+  position: relative;
+  box-shadow: 10px 10px 10px 15px #707070;
+
+}
+
+.modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #EDEDED;
+  width: 100%;
+  padding: 10px;
+}
+
+.popup-body {
+  display: block;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tab {
+  overflow: hidden;
+  /* border-bottom: 1px solid #ccc; */
+}
+
+.tab span {
+  background-color: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin: 10px;
+  padding: 16px 16px;
+  transition: 0.3s;
+  text-decoration: none;
+
+}
+
+.tab span.active {
+  color: blue;
+}
+
+.tabcontent {
+  display: none;
+  padding: 20px 0;
+}
+
+.model-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.model-label {
+  color: black;
+  opacity: 0.6;
+  font-size: 12px;
+}
+
+
+.model-value {
+  color: black;
+  opacity: 1;
+  font-size: 14px;
+}
+
+.location-model-block {
+  display: flex;
+  flex-direction: row;
+  gap: 100px
+}
+
+
+.tabcontent.show {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 20px;
+}
+
+.contact-person-block {
+  margin: 5px;
+  border: 2px dashed #D5E1FC;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  h5 {
+    color: #5A85E3;
+    font-weight: normal;
+  }
+}
+
+  /* button{
+    margin-left:10px;
+    background-color: #5A85E3;
+    border :none;
+    color:white;
+  } */
+
+.popup-footer{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+
+
+
+}
+
+.footer{
+   margin-left: 20px;
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   gap:10px;
+
+   .danger{
+    background-color: #c0392b;
+    color:white
+
+   }
+
+   .safe{
+    background-color: #28a745;
+    color: white;
+   }
+}

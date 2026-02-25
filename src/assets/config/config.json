@@ -1,0 +1,15 @@
+{
+  "apiEndpoint192": "http://103.81.157.85:8000/drm/reports/",
+  "apiEndpoint103": "http://103.81.157.85:8000/drm/reports/",
+  "apiEndpoint" : "http://103.81.157.85:8000/drm/reports/",
+  "apiEndpointRdbmsOld": "http://103.81.157.85:8000/drm/reports/",
+  "apiEndpointRdbms": "http://103.81.157.85:8000/drm/reports/",
+  "apiEndpointSuffix": "?apikey=2cb7e3df-017f-438c-a434-ca2962e363ea" ,
+  "imageUploadEndpointOld": "http://103.81.157.85:8000/drm/reports/uploadfs",
+  "imageUploadEndpoint": "http://103.248.209.130:2210/uploadfs",
+  "imageHttpsUrlPrefixOld": "http://103.81.157.85:8000/drm/reports/iptvconsole/",
+  "imageHttpsUrlPrefix": "http://103.81.157.85:8000/drm/reports/iptvconsole/",
+  "imageUrlPrefixOld": "http://103.81.157.85:8000/drm/reports/",
+  "imageUrlPrefix": "http://103.81.157.85:8000/drm/reports/",
+  "downloadUrl":"http://103.81.157.85:8000/drm/report/"
+}

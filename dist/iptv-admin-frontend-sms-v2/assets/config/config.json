@@ -1,0 +1,15 @@
+{
+  "apiEndpoint": "http://103.255.144.141:7070/admin/api/",
+  "apiEndpointAuth": "http://103.255.144.141:7070/admin/auth/",
+  "adminLogin": "http://103.255.144.141:5002/",
+  "apiEndpointRdbms": "http://103.255.144.141:7070/admin/api/",
+  "apiEndpointVOne": "http://103.255.144.141:7070/iptv/v1.0.2/",
+  "imageHttpsUrlPrefix": "http://103.255.144.141:7070/admin/console/",
+  "imageUploadEndpoint": "http://103.255.144.141:7070/admin/upload/",
+  "imageUrlPrefix": "https://epg.pishow.tv/bucket/images/",
+  "epgEndPoint": "http://103.255.144.141:18075/epg/v1/",
+  "userType": "MSO",
+  "adminLoginasDistributor": "http://103.255.144.141:5003/",
+  "paymentStatus": "",
+  "imagPrefix": "http://103.255.144.141"
+}

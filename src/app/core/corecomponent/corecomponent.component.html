@@ -1,0 +1,19 @@
+<div class="main_page">
+  <app-side-nav *ngIf="loggedIn$ | async"></app-side-nav>
+  <div class="main-container">
+
+    <ng-container *ngIf="!isLoginPage">
+      <div class="content">
+        <router-outlet></router-outlet>
+        <app-toast></app-toast>
+      </div>
+    </ng-container>
+
+    <ng-container *ngIf="isLoginPage">
+      <router-outlet></router-outlet>
+      <app-toast></app-toast>
+    </ng-container>
+
+  </div>
+
+</div>
